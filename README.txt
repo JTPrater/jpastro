@@ -88,8 +88,8 @@ EDITING
   Photos are listed newest first.
 
 NOTE ON SPEED
-  The ten PNGs total about 130 MB, which is slow on phone data.
-  Converting them to high-quality JPEGs would cut that to roughly 18 MB
+  The twelve PNGs total about 172 MB, which is slow on phone data.
+  Converting them to high-quality JPEGs would cut that to roughly 24 MB
   with no visible difference at web size.
 
   This is worth more on GitHub than on a drag-and-drop host: a repo
